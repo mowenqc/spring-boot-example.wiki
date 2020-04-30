@@ -5,3 +5,4 @@
     </dependency>
 2. thymeleaf 语法使用# 
     ${}, for, each, if, switch/case的基本使用
+https://github.com/mowenqc/spring-boot-example/tree/master/2-spring-boot-thymeleaf
