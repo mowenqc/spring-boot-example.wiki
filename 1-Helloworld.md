@@ -6,3 +6,4 @@
 我觉得嘛，这块要学习，也就为了换个工作的面试只用，免得别人招聘信息中写明要spring boot, 而不知道是各啥玩意的尴尬
 既然要学，不管是在装逼还是兴趣、还是要在工作中要用，就要学得扎实
 # 2. spring boot 2.2.6 helloworld
+https://github.com/mowenqc/spring-boot-example/tree/master/1-spring-boot-helloworld
