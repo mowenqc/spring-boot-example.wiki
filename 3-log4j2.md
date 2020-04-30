@@ -45,11 +45,13 @@
         </root>
     </loggers>
 </configuration>
+
 # 4. 写log文件
 Logger logger = LogManager.getLogger(getClass());
 logger.info("info log");
 logger.error("error log");
 logger.debug("debug log");
+
 # 5. 问题
 如果没有生效，请检查是否有其他的日志发生了冲突，剔除可能冲突的依赖，log4j,logback,在一个个包中逐步排查
 
