@@ -1,16 +1,16 @@
-1. 加入依赖包
+# 1. 加入依赖包# 
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-log4j2</artifactId>
         </dependency>
-2. 剔除spring-boot-web中logback依赖包
+# 2. 剔除spring-boot-web中logback依赖包
         <exclusions>
                 <exclusion>
                     <groupId>org.springframework.boot</groupId>
                     <artifactId>spring-boot-starter-logging</artifactId>
                 </exclusion>
         </exclusions>
-3. 配置log4j2.xml配置文件
+# 3. 配置log4j2.xml配置文件
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration status="error" monitorInterval="30">
     <!--先定义所有的appender-->
@@ -45,11 +45,12 @@
         </root>
     </loggers>
 </configuration>
-4. 写log文件
+# 4. 写log文件
 Logger logger = LogManager.getLogger(getClass());
 logger.info("info log");
 logger.error("error log");
 logger.debug("debug log");
-5. 问题
+# 5. 问题
 如果没有生效，请检查是否有其他的日志发生了冲突，剔除可能冲突的依赖，log4j,logback,在一个个包中逐步排查
+
 https://github.com/mowenqc/spring-boot-example/tree/master/3-spring-boot-log4j2
